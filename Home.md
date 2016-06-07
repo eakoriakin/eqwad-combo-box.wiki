@@ -1,11 +1,23 @@
-# TODO
-* Create separate project for the component. Do not build files. It is assumed that component files will be build in customer's project.
-* Upload the component to npm.
-* Create test project.
-* Install the component in test project.
-* See if the component works in test project.
-* Add private access modifier to every private members of the component, e.g.
+# Table of contents
+* [Dependencies](#dependencies)
+* [Download](#download)
+* [Installation](#installation)
+* [Example](#example)
+* [Properties](#properties)
+* [Methods](#methods)
 
-    private _highlight(color: string) {
-        this._el.style.backgroundColor = color;
-    }
+# Dependencies
+* [Angular2](https://angular.io/) (2.0.0-beta.17 or higher).
+
+# Download
+Download it using npm:
+
+`npm install eqwad-combo-box`
+
+# Installation
+
+# Example
+
+# Properties
+
+# Methods

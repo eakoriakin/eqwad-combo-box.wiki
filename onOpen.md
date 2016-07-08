@@ -2,7 +2,7 @@
 Fires when the list is opened by the user.
 
 ## Examples
-**Subscribes to `onOpen` the event**:
+**Subscribes to `onOpen` event**:
 
 HTML:
 

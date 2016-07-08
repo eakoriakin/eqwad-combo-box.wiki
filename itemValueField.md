@@ -1,5 +1,5 @@
 ## Summary
-The field of the data item that provides the text content of the list items. The component will filter the data based on this field.
+The field of the data item that provides the value of the component.
 
 ## Default value
 Value: `''`
@@ -13,7 +13,7 @@ Type: `String`
 HTML:
 
     <eq-combo-box #fabricsComboBox
-        [itemTextField]="'name'"
+        [itemValueField]="'id'"
     </eq-combo-box>
 
 TypeScript:
@@ -27,7 +27,7 @@ TypeScript:
 HTML:
 
     <eq-combo-box #fabricsComboBox
-        [itemTextField]="'name'"
+        [itemValueField]="'id'"
     </eq-combo-box>
 
 TypeScript:
@@ -37,7 +37,7 @@ TypeScript:
 
         constructor() {
             setTimeout(() => {
-                let itemTextField = this.fabricsComboBox.itemTextField;
+                let itemValueField = this.fabricsComboBox.itemValueField;
             }, 1000);
         }
     }

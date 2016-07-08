@@ -16,6 +16,73 @@ Download it using npm:
 `npm install eqwad-combo-box`
 
 # Installation
+Include Eqwad ComboBox CSS file in your main app HTML file and configure SystemJS.
+
+    <!DOCTYPE html>
+    <html>
+        <head>
+            <link rel="stylesheet" href="node_modules/font-awesome/css/font-awesome.min.css">
+            <link rel="stylesheet" href="node_modules/eqwad-combo-box/eqwad-combo-box.css">
+            <script src="node_modules/systemjs/dist/system.src.js"></script>
+            <script src="node_modules/angular2/bundles/angular2-polyfills.js"></script>
+            <script src="node_modules/angular2/bundles/angular2.js"></script>
+            <script>
+                System.config({
+                    packages: {
+                        app: {
+                            format: 'register',
+                            defaultExtension: 'js'
+                        },
+                        'eqwad-combo-box': {}
+                    },
+                    map: {
+                        'eqwad-combo-box': 'node_modules/eqwad-combo-box/eqwad-combo-box.js'
+                    }
+                });
+
+                System.import ('app/app').then(null, console.error.bind(console));
+            </script>
+        </head>
+    </html>
+
+Import it to your app component.
+
+    import { Component, ViewChild } from 'angular2/core';
+    import { EqwadComboBox } from 'eqwad-combo-box';
+
+    @Component({
+        selector: 'app',
+        templateUrl: 'app.component.html',
+        directives: [
+            EqwadComboBox
+        ]
+    })
+    export class AppComponent {
+        fabrics = [
+            { name: 'Cotton', id: '1' },
+            { name: 'Polyester', id: '2' },
+            { name: 'Cotton/Polyester', id: '3' },
+            { name: 'Rib Knit', id: '4' }
+        ];
+
+        @ViewChild('fabricsComboBox') fabricsComboBox: EqwadComboBox;
+
+        constructor() {
+
+        }
+    }
+
+Declare it in the component's HTML file.
+
+    <eq-combo-box #fabricsComboBox
+        [items]=fabrics
+        [itemValueField]="'id'"
+        [itemTextField]="'name'"
+        [placeholder]="'Select fabric...'"
+        (onSelect)="select($event)"
+        (onOpen)="open()"
+        (onClose)="close()">
+    </eq-combo-box>
 
 # Example
 

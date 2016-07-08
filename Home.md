@@ -89,6 +89,8 @@ Declare it in the component's HTML file.
 # Properties
 ### [items](/eakoryakin/eqwad-combo-box/wiki/items)
 ### [itemTextField](/eakoryakin/eqwad-combo-box/wiki/itemTextField)
+The field of the data item that provides the text content of the list items. The component will filter the data based on this field.
+
 ### [itemValueField](/eakoryakin/eqwad-combo-box/wiki/itemValueField)
 ### [placeholder](/eakoryakin/eqwad-combo-box/wiki/placeholder)
 The hint displayed by the component when the value is not selected.

@@ -86,8 +86,6 @@ Declare it in the component's HTML file.
         (onSelect)="select($event)"
     </eq-combo-box>
 
-# Example
-
 # Properties
 ### [items](/eakoryakin/eqwad-combo-box/wiki/items)
 ### [itemTextField](/eakoryakin/eqwad-combo-box/wiki/itemTextField)

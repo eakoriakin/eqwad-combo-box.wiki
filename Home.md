@@ -33,9 +33,7 @@ Opens the list.
 
 # Events
 ### [onClose](/eakoryakin/eqwad-combo-box/wiki/onClose)
-
 ### [onOpen](/eakoryakin/eqwad-combo-box/wiki/onOpen)
-
 ### [onSelect](/eakoryakin/eqwad-combo-box/wiki/onSelect)
 
 

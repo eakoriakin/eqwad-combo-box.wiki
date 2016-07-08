@@ -114,3 +114,4 @@ Fires when the list is closed by the user.
 Fires when the list is opened by the user.
 
 ### [onSelect](/eakoryakin/eqwad-combo-box/wiki/onSelect)
+Fires when an item from the list is selected by the user.

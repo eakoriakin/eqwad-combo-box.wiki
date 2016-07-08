@@ -1,5 +1,5 @@
 ## Summary
-The hint displayed by the component when value is not selected.
+The hint displayed by the component when the value is not selected.
 
 ## Default value
 Value: `''`

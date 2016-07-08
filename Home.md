@@ -19,24 +19,24 @@ Download it using npm:
 # Example
 
 # Properties
-## [items](/eakoryakin/eqwad-combo-box/wiki/items)
-## [itemTextField](/eakoryakin/eqwad-combo-box/wiki/itemTextField)
-## [itemValueField](/eakoryakin/eqwad-combo-box/wiki/itemValueField)
-## [placeholder](/eakoryakin/eqwad-combo-box/wiki/placeholder)
+### [items](/eakoryakin/eqwad-combo-box/wiki/items)
+### [itemTextField](/eakoryakin/eqwad-combo-box/wiki/itemTextField)
+### [itemValueField](/eakoryakin/eqwad-combo-box/wiki/itemValueField)
+### [placeholder](/eakoryakin/eqwad-combo-box/wiki/placeholder)
 
 # Methods
-## [close()](/eakoryakin/eqwad-combo-box/wiki/close())
+### [close()](/eakoryakin/eqwad-combo-box/wiki/close())
 Closes the list.
 
-## [open()](/eakoryakin/eqwad-combo-box/wiki/open())
+### [open()](/eakoryakin/eqwad-combo-box/wiki/open())
 Opens the list.
 
 # Events
-## [onClose](/eakoryakin/eqwad-combo-box/wiki/onClose)
+### [onClose](/eakoryakin/eqwad-combo-box/wiki/onClose)
 
-## [onOpen](/eakoryakin/eqwad-combo-box/wiki/onOpen)
+### [onOpen](/eakoryakin/eqwad-combo-box/wiki/onOpen)
 
-## [onSelect](/eakoryakin/eqwad-combo-box/wiki/onSelect)
+### [onSelect](/eakoryakin/eqwad-combo-box/wiki/onSelect)
 
 
 

@@ -13,7 +13,7 @@ Type: `Array<Object>`
 HTML:
 
     <eq-combo-box #fabricsComboBox
-        [items]=fabrics
+        [items]=fabrics>
     </eq-combo-box>
 
 TypeScript:
@@ -34,7 +34,7 @@ TypeScript:
 HTML:
 
     <eq-combo-box #fabricsComboBox
-        [items]=fabrics
+        [items]=fabrics>
     </eq-combo-box>
 
 TypeScript:

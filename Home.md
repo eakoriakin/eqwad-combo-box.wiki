@@ -18,7 +18,7 @@ Download it using npm:
 # Installation
 
 
-1. Include Eqwad ComboBox CSS file in your main app HTML file and configure SystemJS.
+1. Include Eqwad ComboBox CSS file in your main app HTML file and configure SystemJS.  
 
     <!DOCTYPE html>
     <html>

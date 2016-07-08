@@ -26,8 +26,10 @@ Download it using npm:
 
 # Methods
 ## [close()](/eakoryakin/eqwad-combo-box/wiki/close())
+Closes the list.
 
 ## [open()](/eakoryakin/eqwad-combo-box/wiki/open())
+Opens the list.
 
 # Events
 ## [onClose](/eakoryakin/eqwad-combo-box/wiki/onClose)

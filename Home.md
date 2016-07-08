@@ -4,6 +4,7 @@
 * [Installation](#installation)
 * [Properties](#properties)
 * [Methods](#methods)
+* [Events](#events)
 
 # Dependencies
 * [Angular2](https://angular.io/) (2.0.0-beta.17 or higher).

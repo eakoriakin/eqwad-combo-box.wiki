@@ -91,6 +91,7 @@ Declare it in the component's HTML file.
 ### [itemTextField](/eakoryakin/eqwad-combo-box/wiki/itemTextField)
 ### [itemValueField](/eakoryakin/eqwad-combo-box/wiki/itemValueField)
 ### [placeholder](/eakoryakin/eqwad-combo-box/wiki/placeholder)
+The hint displayed by the component when the value is not selected.
 
 # Methods
 ### [close()](/eakoryakin/eqwad-combo-box/wiki/close())
@@ -103,6 +104,3 @@ Opens the list.
 ### [onClose](/eakoryakin/eqwad-combo-box/wiki/onClose)
 ### [onOpen](/eakoryakin/eqwad-combo-box/wiki/onOpen)
 ### [onSelect](/eakoryakin/eqwad-combo-box/wiki/onSelect)
-
-
-

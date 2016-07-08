@@ -13,7 +13,7 @@ Type: `String`
 HTML:
 
     <eq-combo-box #fabricsComboBox
-        [placeholder]="'Select fabric...'"
+        [placeholder]="'Select fabric...'">
     </eq-combo-box>
 
 TypeScript:
@@ -27,7 +27,7 @@ TypeScript:
 HTML:
 
     <eq-combo-box #fabricsComboBox
-        [placeholder]="'Select fabric...'"
+        [placeholder]="'Select fabric...'">
     </eq-combo-box>
 
 TypeScript:

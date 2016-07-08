@@ -2,7 +2,7 @@
 Fires when the list is closed by the user.
 
 ## Examples
-**Subscribes to the event**:
+**Subscribes to `onClose` event**:
 
 HTML:
 
@@ -14,4 +14,8 @@ TypeScript:
 
     export class AppComponent {
         @ViewChild('fabricsComboBox') fabricsComboBox: EqwadComboBox;
+
+        close() {
+            // Handle the event.
+        }
     }

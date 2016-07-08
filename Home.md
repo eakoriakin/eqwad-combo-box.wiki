@@ -16,7 +16,9 @@ Download it using npm:
 `npm install eqwad-combo-box`
 
 # Installation
-Include Eqwad ComboBox CSS file in your main app HTML file and configure SystemJS.
+Follow the steps below to add Eqwad ComboBox to your app. You can check out [Eqwad ComboBox Demo]() for an example.
+
+1. Include Eqwad ComboBox CSS file in your main app HTML file and configure SystemJS.
 
     <!DOCTYPE html>
     <html>
@@ -45,7 +47,7 @@ Include Eqwad ComboBox CSS file in your main app HTML file and configure SystemJ
         </head>
     </html>
 
-Import it to your app component.
+2. Import it to your app component.
 
     import { Component, ViewChild } from 'angular2/core';
     import { EqwadComboBox } from 'eqwad-combo-box';
@@ -68,11 +70,13 @@ Import it to your app component.
         @ViewChild('fabricsComboBox') fabricsComboBox: EqwadComboBox;
 
         constructor() {
-
+            select(item: Object) {
+                
+            }
         }
     }
 
-Declare it in the component's HTML file.
+3. Declare it in the component's HTML file.
 
     <eq-combo-box #fabricsComboBox
         [items]=fabrics
@@ -80,8 +84,6 @@ Declare it in the component's HTML file.
         [itemTextField]="'name'"
         [placeholder]="'Select fabric...'"
         (onSelect)="select($event)"
-        (onOpen)="open()"
-        (onClose)="close()">
     </eq-combo-box>
 
 # Example

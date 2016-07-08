@@ -8,6 +8,7 @@
 
 # Dependencies
 * [Angular2](https://angular.io/) (2.0.0-beta.17 or higher).
+* [Font Awesome]() (4.5.0 or higher).
 
 # Download
 Download it using npm:

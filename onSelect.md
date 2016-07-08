@@ -2,7 +2,7 @@
 Fires when an item from the list is selected by the user.
 
 ## Event data
-item `Object`
+item `Object`  
 The selected item.
 
 ## Examples

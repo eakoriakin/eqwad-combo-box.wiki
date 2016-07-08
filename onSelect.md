@@ -1,6 +1,10 @@
 ## Summary
 Fires when an item from the list is selected by the user.
 
+## Event data
+item `Object`
+The selected item.
+
 ## Examples
 **Subscribes to `onSelect` event**:
 

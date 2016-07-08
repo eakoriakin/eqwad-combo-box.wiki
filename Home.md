@@ -108,5 +108,9 @@ Opens the list.
 
 # Events
 ### [onClose](/eakoryakin/eqwad-combo-box/wiki/onClose)
+Fires when the list is closed by the user.
+
 ### [onOpen](/eakoryakin/eqwad-combo-box/wiki/onOpen)
+Fires when the list is opened by the user.
+
 ### [onSelect](/eakoryakin/eqwad-combo-box/wiki/onSelect)

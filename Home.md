@@ -1,10 +1,14 @@
 # Table of contents
+* [Examples ](#examples)
 * [Dependencies](#dependencies)
 * [Download](#download)
 * [Installation](#installation)
 * [Properties](#properties)
 * [Methods](#methods)
 * [Events](#events)
+
+# Examples
+Examples are [here](https://eqwad-combo-box-demo.herokuapp.com/).
 
 # Dependencies
 * [Angular2](https://angular.io/) (2.0.0-beta.17 or higher).

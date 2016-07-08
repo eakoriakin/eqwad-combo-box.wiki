@@ -16,7 +16,7 @@ Download it using npm:
 `npm install eqwad-combo-box`
 
 # Installation
-Follow the steps below to add Eqwad ComboBox to your app. You can check out [Eqwad ComboBox Demo](https://github.com/eakoryakin/eqwad-combo-box-demo) for an example.
+Follow the steps below to add Eqwad ComboBox to your app. Also check out [Eqwad ComboBox Demo](https://github.com/eakoryakin/eqwad-combo-box-demo) for an example.
 
 Include Eqwad ComboBox CSS file in your main app HTML file and configure SystemJS.  
 

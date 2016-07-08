@@ -70,7 +70,7 @@ Import it to your app component.
 
         constructor() {
             select(item: Object) {
-                
+                // Handle the event.
             }
         }
     }
@@ -82,7 +82,7 @@ Declare it in the component's HTML file.
         [itemValueField]="'id'"
         [itemTextField]="'name'"
         [placeholder]="'Select fabric...'"
-        (onSelect)="select($event)"
+        (onSelect)="select($event)">
     </eq-combo-box>
 
 # Properties

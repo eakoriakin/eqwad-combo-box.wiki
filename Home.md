@@ -2,7 +2,6 @@
 * [Dependencies](#dependencies)
 * [Download](#download)
 * [Installation](#installation)
-* [Example](#example)
 * [Properties](#properties)
 * [Methods](#methods)
 

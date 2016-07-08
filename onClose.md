@@ -1,5 +1,5 @@
 ## Summary
-Fires when the list is opened by the user.
+Fires when the list is closed by the user.
 
 ## Examples
 **Subscribes to the event**:

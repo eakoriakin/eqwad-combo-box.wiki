@@ -88,6 +88,8 @@ Declare it in the component's HTML file.
 
 # Properties
 ### [items](/eakoryakin/eqwad-combo-box/wiki/items)
+The data source of the component which is used to display a list of values.
+
 ### [itemTextField](/eakoryakin/eqwad-combo-box/wiki/itemTextField)
 The field of the data item that provides the text content of the list items. The component will filter the data based on this field.
 

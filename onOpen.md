@@ -16,6 +16,6 @@ TypeScript:
         @ViewChild('fabricsComboBox') fabricsComboBox: EqwadComboBox;
 
         open() {
-            console.log('open');
+            // Handle the event.
         }
     }

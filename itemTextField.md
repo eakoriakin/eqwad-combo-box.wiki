@@ -8,7 +8,7 @@ Value: `''`
 Type: `String`
 
 ## Examples
-**Sets `itemValueField` field**:
+**Sets `itemTextField` field**:
 
 HTML:
 
@@ -22,7 +22,7 @@ TypeScript:
         @ViewChild('fabricsComboBox') fabricsComboBox: EqwadComboBox;
     }
 
-**Gets `itemValueField` field**:
+**Gets `itemTextField` field**:
 
 HTML:
 

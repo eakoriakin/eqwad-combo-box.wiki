@@ -1,4 +1,4 @@
-# Properties
+# Fields
 [items](/eakoryakin/eqwad-combo-box/wiki/items)  
 [itemTextField](/eakoryakin/eqwad-combo-box/wiki/itemTextField)  
 [itemValueField](/eakoryakin/eqwad-combo-box/wiki/itemValueField)  

@@ -3,6 +3,7 @@
 [itemTextField](/eakoryakin/eqwad-combo-box/wiki/itemTextField)  
 [itemValueField](/eakoryakin/eqwad-combo-box/wiki/itemValueField)  
 [placeholder](/eakoryakin/eqwad-combo-box/wiki/placeholder)
+[value](/eakoryakin/eqwad-combo-box/wiki/value)
 
 # Methods
 [close()](/eakoryakin/eqwad-combo-box/wiki/close())  

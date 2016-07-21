@@ -1,50 +1,43 @@
 ## Summary
-The value of the component.  
-The field contains selected item when a user selects an item. If the user types in text and no related item is found in the list then a new object is assigned to `value` field. The object contains only one property which has a name of `itemTextField` field. E.g. if `itemTextField` is equals to "name" then the object will be as follows:
-
-    {
-        name: ''
-    }
+The field of the data item that provides the text content of the list items. The component will filter the data based on this field.
 
 ## Default value
-Value: `null`
+Value: `''`
 
 ## Returns
-Type: `Object`
+Type: `String`
 
 ## Examples
-**Sets `value` field**:
+**Sets `itemTextField` field**:
 
 HTML:
 
     <eq-combo-box #fabricsComboBox
-        [value]=fabric>
+        [itemTextField]="'name'">
     </eq-combo-box>
 
 TypeScript:
 
     export class AppComponent {
         @ViewChild('fabricsComboBox') fabricsComboBox: EqwadComboBox;
-        fabric = { name: 'Polyester', id: '2' };
     }
 
-**Gets `value` field**:
+**Gets `itemTextField` field**:
 
 HTML:
 
     <eq-combo-box #fabricsComboBox
-        [value]=fabric>
+        [itemTextField]="'name'">
     </eq-combo-box>
 
 TypeScript:
 
     export class AppComponent {
         @ViewChild('fabricsComboBox') fabricsComboBox: EqwadComboBox;
-        fabric = { name: 'Polyester', id: '2' };
 
         constructor() {
             setTimeout(() => {
-                let value= this.fabricsComboBox.value;
+                let itemTextField = this.fabricsComboBox.itemTextField;
             }, 1000);
         }
     }

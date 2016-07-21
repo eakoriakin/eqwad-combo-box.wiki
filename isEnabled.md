@@ -37,7 +37,7 @@ TypeScript:
 
         constructor() {
             setTimeout(() => {
-                let isEnabled= this.fabricsComboBox.isEnabled;
+                let isEnabled = this.fabricsComboBox.isEnabled;
             }, 1000);
         }
     }

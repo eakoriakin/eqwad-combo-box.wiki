@@ -18,7 +18,6 @@ Type: `Object`
 HTML:
 
     <eq-combo-box #fabricsComboBox
-        [itemTextField]="'name'"
         [value]=fabric>
     </eq-combo-box>
 
@@ -29,12 +28,11 @@ TypeScript:
         fabric = { name: 'Polyester', id: '2' };
     }
 
-**Gets `itemTextField` field**:
+**Gets `value` field**:
 
 HTML:
 
     <eq-combo-box #fabricsComboBox
-        [itemTextField]="'name'"
         [value]=fabric>
     </eq-combo-box>
 

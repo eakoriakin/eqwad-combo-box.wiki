@@ -19,7 +19,7 @@ Type: `Object`
 HTML:
 
     <eq-combo-box #fabricsComboBox
-        [value]=fabric>
+        [value]="fabric">
     </eq-combo-box>
 
 TypeScript:
@@ -37,7 +37,7 @@ TypeScript:
 HTML:
 
     <eq-combo-box #fabricsComboBox
-        [value]=fabric>
+        [value]="fabric">
     </eq-combo-box>
 
 TypeScript:

@@ -1,8 +1,9 @@
 ## Summary
 The value of the component.  
-The field contains selected item when a user selects an item. If the user types in text and no related item is found in the list then a new object is assigned to `value` field. The object contains only one property which has a name of `itemTextField` field. E.g. if `itemTextField` is equals to "name" then the object will be as follows:
+The field contains a selected item. If the user types in text focuses out and no related item is found in the list, then a new object is set as a value. The object contains two fields which names are taken from `itemValueField` and `itemTextField` parameters, e.g:
 
     {
+        id: '',
         name: ''
     }
 
@@ -25,7 +26,10 @@ TypeScript:
 
     export class AppComponent {
         @ViewChild('fabricsComboBox') fabricsComboBox: EqwadComboBox;
-        fabric = { name: 'Polyester', id: '2' };
+        fabric = {
+            id: '2',
+            name: 'Polyester'
+        };
     }
 
 **Gets `value` field**:
@@ -40,7 +44,10 @@ TypeScript:
 
     export class AppComponent {
         @ViewChild('fabricsComboBox') fabricsComboBox: EqwadComboBox;
-        fabric = { name: 'Polyester', id: '2' };
+        fabric = {
+            id: '2',
+            name: 'Polyester'
+        };
 
         constructor() {
             setTimeout(() => {

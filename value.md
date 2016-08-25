@@ -1,6 +1,6 @@
 ## Summary
 The value of the component.  
-The field contains a selected item. If the user types in text focuses out and no related item is found in the list, then a new object is set as a value. The object contains two fields which names are taken from `itemValueField` and `itemTextField` parameters, e.g:
+The field contains a selected item. If the user types in text, focuses out and typed item is found in the list, then a new object will be set as a value. The object contains two fields which names are taken from `itemValueField` and `itemTextField` parameters. E.g., if `itemValueField` equals to 'id' and `itemTextField` - to 'name', then the object will be as follows:
 
     {
         id: '',
@@ -50,8 +50,6 @@ TypeScript:
         };
 
         constructor() {
-            setTimeout(() => {
-                let value= this.fabricsComboBox.value;
-            }, 1000);
+            let value = this.fabricsComboBox.value;
         }
     }

@@ -1,6 +1,6 @@
 ## Summary
 The value of the component.  
-The field contains a selected item. A user can also type custom text. In this case if the text does not correspond to any item in the list, then a new object will be set as value, when the user focuses out from the component. If the user enters custom text, value object will contain two fields which names are taken from `itemValueField` and `itemTextField` parameters. E.g., if `itemValueField` equals to 'id' and `itemTextField` - to 'name', then the object will be as follows:
+The field contains a selected item. A user can also type custom text. In this case if the text does not correspond to any item in the list, then a new object will be set as value, when the user focuses out from the component. If the user enters custom text, value object will contain two fields which names are taken from `itemValueField` and `itemTextField` parameters. E.g., if `itemValueField` equals to "id" and `itemTextField` - to "name", then the object will be as follows:
 
     {
         id: '',
